@@ -16,7 +16,6 @@ namespace Lab1
             double price = Tax.CalculateTax(my_amount) + my_amount;
 
             Console.WriteLine($"The final price is : {price:c}");
-
         }
     }
 }
